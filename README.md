@@ -1,4 +1,3 @@
-# CS_Project
 # ชื่อโครงงานภาษาไทย
 ### Project Title in English
 
@@ -18,3 +17,5 @@
 git clone https://github.com/kittiyapo-svg/CS_Project.git
 cd CS_Project
 docker compose up -d
+ลิงก์
+Repository: https://github.com/kittiyapo-svg/CS_Project
