@@ -17,5 +17,8 @@
 git clone https://github.com/kittiyapo-svg/CS_Project.git
 cd CS_Project
 docker compose up -d
-ลิงก์
-Repository: https://github.com/kittiyapo-svg/CS_Project
+```
+
+## ลิงก์
+- Repository: https://github.com/kittiyapo-svg/CS_Project
+- สาธิตระบบ (ถ้ามี): ใส่ลิงก์เว็บหรือวิดีโอสาธิต
